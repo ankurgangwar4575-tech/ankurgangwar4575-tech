@@ -103,6 +103,7 @@
 ## 🏆 Achievements
 
 - 🧩 Solved **1100+ DSA problems** across platforms
+- 🌍 **Global Rank 3701** in LeetCode Weekly Contest 529
 - 🌍 **Global Rank 3759** in LeetCode Weekly Contest 473
 - 🌍 **Global Rank 403** in CodeChef START225D
 
