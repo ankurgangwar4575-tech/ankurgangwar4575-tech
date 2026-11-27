@@ -135,7 +135,7 @@
 
 ## 🎯 Areas of Interest
 
-`Artificial Intelligence` · `Machine Learning` · `Data Science` · `Software Development` · `Object Oriented Programming` · `DBMS` · `Operating Systems` · `Data Structures and Algorithms` · `Competitive Programming` · `Web Development`
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` . `Data Science` · `Software Development` · `Object Oriented Programming` · `DBMS` · `Operating Systems` · `Data Structures and Algorithms` · `Competitive Programming` · `Web Development`
 
 ---
 
