@@ -4,7 +4,7 @@
 
 ### AI/ML Enthusiast · Full Stack Web Developer · Problem Solver
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=B.Tech+%40+MNNIT+Allahabad;Building+ML+models+and+full+stack+apps;1000%2B+DSA+problems+solved;Always+learning%2C+always+shipping" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=B.Tech+%40+MNNIT+Allahabad;Building+ML+models+and+full+stack+apps;1100%2B+DSA+problems+solved;Always+learning%2C+always+shipping" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankurgangwar4575@gmail.com)
