@@ -102,7 +102,7 @@
 
 ## 🏆 Achievements
 
-- 🧩 Solved **1100+ DSA problems** across platforms
+- 🧩 Solved **1200+ DSA problems** across platforms
 - 🌍 **Global Rank 917** in LeetCode Weekly Contest 530
 - 🌍 **Global Rank 1730** in Codeforces Round 1138 (Div 3)
 - 🌍 **Global Rank 403** in CodeChef START225D
@@ -113,7 +113,7 @@
 
 | Platform | Highlights |
 |---|---|
-| [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/ankur01-02) | 850+ problems, max rating 1664 |
+| [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/ankur01-02) | 900+ problems, max rating 1664 |
 | [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ankur009) | Pupil, 550+ problems, max rating 1242 |
 | [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/ankur01-02) | 2 Star, max rating 1474 |
 | [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/ankur02) | 350+ problems |
