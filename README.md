@@ -71,6 +71,15 @@
 
 ## 🚀 Featured Projects
 
+### 📊 Snap Class — AI-Powered Attendance System
+*An attendance management app that helps teachers record and review student attendance using face and voice recognition*
+
+- Built a web app that replaces manual roll calls with photo- and audio-based attendance workflows
+- Developed face matching to identify enrolled students from  photos and QR or code-based subject enrollment
+- Integrated Supabase to store student profiles, subjects, enrollments, and attendance records for dashboards
+
+`Python` `Scikit-learn` `Streamlit` `Supabase(PostgreSQL)` `bcrypt` `dlib` `HTML` `CSS` `JavaScript`
+
 ### 📊 E-Commerce Growth Analytics
 *An end-to-end ML platform and BI dashboard for e-commerce analytics*
 
