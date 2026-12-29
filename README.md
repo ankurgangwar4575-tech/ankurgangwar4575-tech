@@ -71,6 +71,15 @@
 
 ## 🚀 Featured Projects
 
+### 📄 AI-Powered ATS Resume System
+*An AI-assisted resume analysis app that reviews a resume against common ATS (Applicant Tracking System)*
+
+- Built an AI-powered ATS resume scorer that analyzes PDF and DOCX resumes and provides an overall score with feedback on formatting, keywords, content, skills, and ATS compatibility
+- Added job-description matching to identify relevant keywords, missing skills, and semantic similarity between a resume and a target role
+- Developed a Streamlit frontend and FastAPI backend, using Groq for structured resume parsing and Supabase for authentication and analysis history
+- 
+`Python` `FastAPI` `Streamlit` `Supabase(PostgreSQL)` `spaCy` `Sentence Transformers` `Groq API`
+
 ### 📊 Snap Class — AI-Powered Attendance System
 *An attendance management app that helps teachers record and review student attendance using face and voice recognition*
 
