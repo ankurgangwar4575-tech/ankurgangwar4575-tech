@@ -74,7 +74,7 @@
 ### 📄 AI-Powered ATS Resume System
 *An AI-assisted resume analysis app that reviews a resume against common ATS (Applicant Tracking System)*
 
-- Built an AI-powered ATS resume scorer that analyzes resumes and provides an overall score with feedback on keyword and content of resume
+- Built an AI-powered ATS resume scorer that analyzes resumes and provides an overall score with feedback on contents of resumes
 - Added job-description matching to identify relevant keywords, missing skills, and semantic similarity between a resume and a target role
 - Developed a Streamlit frontend and FastAPI backend, using Groq for structured resume parsing and Supabase for authentication and analysis history
 `Python` `FastAPI` `Streamlit` `Supabase(PostgreSQL)` `spaCy` `Sentence Transformers` `Groq API`
