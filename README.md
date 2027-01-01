@@ -123,7 +123,7 @@
 - 🧩 Solved **1200+ DSA problems** across platforms
 - 🌍 **Global Rank 917** in LeetCode Weekly Contest 530
 - 🌍 **Global Rank 1730** in Codeforces Round 1138 (Div 3)
-- 🌍 **Global Rank 403** in CodeChef START225D
+- 🌍 **Global Rank 423** in CodeChef START225D
 
 ---
 
